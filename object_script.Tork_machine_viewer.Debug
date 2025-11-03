@@ -1,0 +1,13 @@
+debug/chart.o
+debug/dialog_report_stend.o
+debug/limreport.o
+debug/main.o
+debug/mainwindow.o
+debug/qcustomplot.o
+debug/qrc_demo_r2.o
+debug/qrc_report.o
+debug/moc_chart.o
+debug/moc_dialog_report_stend.o
+debug/moc_limreport.o
+debug/moc_mainwindow.o
+debug/moc_qcustomplot.o

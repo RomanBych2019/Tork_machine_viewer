@@ -1,0 +1,13 @@
+release/chart.o
+release/dialog_report_stend.o
+release/limreport.o
+release/main.o
+release/mainwindow.o
+release/qcustomplot.o
+release/qrc_demo_r2.o
+release/qrc_report.o
+release/moc_chart.o
+release/moc_dialog_report_stend.o
+release/moc_limreport.o
+release/moc_mainwindow.o
+release/moc_qcustomplot.o
